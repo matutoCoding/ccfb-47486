@@ -1,0 +1,19 @@
+{
+  "name": "blown-film-sim",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "吹膜泡管厚度与冷却仿真系统 (TypeScript + WebGL2 + Web Worker + IndexedDB)",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "test": "node --test tests/physics.test.ts",
+    "test:browser": "node tests/browser-smoke.mjs http://localhost:4173/"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.1"
+  }
+}

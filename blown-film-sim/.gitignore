@@ -1,0 +1,7 @@
+node_modules/
+dist/
+preview.log
+shots/
+chrome-profile-*/
+*.local
+.DS_Store
